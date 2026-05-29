@@ -1,0 +1,119 @@
+
+body{
+    background-color:rgb(15, 16, 69);
+    color:rgb(176, 148, 79);
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+
+}
+
+
+header{
+    background-color:rgb(176, 148, 79);
+    color:black;
+    text-align: center;
+    padding: 30px 20px;
+    border-bottom: 3px solid whitesmoke;
+
+}
+
+header .logo{
+    max-height: 800px;
+    margin-bottom: 10px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+header h1{
+    margin: 0;
+    font-size: 2.8rem;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+
+}
+
+header p{
+    color: whitesmoke;
+    font-style: italic;
+    font-size: 1.3rem;
+    margin-top: 5px;
+}
+
+
+main{
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+main section{
+    background-color: rgb(60, 24, 24);
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    border-left: 5px solid whitesmoke;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.7);
+    overflow: hidden;
+    
+}
+
+
+section h2{
+    color: whitesmoke;
+    margin-top: 0;
+    border-bottom: 1px solid whitesmoke;
+    padding-bottom: 10px;
+}
+
+section img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border: 2px solid whitesmoke;
+    border-radius: 4px;
+}
+
+section ol{
+    padding-left: 50px;
+    list-style-type: circle;
+}
+
+section ol li{
+    margin-bottom: 10px;
+}
+
+
+
+
+
+#carouselExample{
+    margin: 0 auto ;
+    max-width: 95%;
+
+}
+
+
+footer ol{
+    color: yellow;
+    padding-left: 20px;
+    list-style-type: none;
+}
+
+footer ol li{
+    margin-bottom: 10px;
+}
+
+footer{
+    text-align: center;
+    padding: 20px;
+    background-color: rgb(72, 72, 72);
+    color: black;
+    font-size: 0.9rem;
+    border-top: 1px solid whitesmoke;
+    margin-top: 50px;
+}
